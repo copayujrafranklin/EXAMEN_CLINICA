@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>✏️ Editar Paciente</h1>
+
+<form method="POST">
+    <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre completo</label>
+        <input type="text" class="form-control" id="nombre" name="nombre" value="{{ paciente.nombre }}" required>
+    </div>
+    
+    <div class="mb-3">
+        <label for="telefono" class="form-label">Teléfono</label>
+        <input type="text" class="form-control" id="telefono" name="telefono" value="{{ paciente.telefono }}" required>
+    </div>
+    
+    <button type="submit" class="btn btn-primary">💾 Actualizar</button>
+    <a href="/pacientes/" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}

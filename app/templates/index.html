@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center">
+    <h1 class="display-4">Bienvenido a MediControl</h1>
+    <p class="lead">Sistema de gestión de médicos, pacientes y citas médicas</p>
+    <hr class="my-4">
+    <div class="row mt-5">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">👨‍⚕️ Médicos</h5>
+                    <p class="card-text">Gestionar especialistas médicos</p>
+                    <a href="/medicos/" class="btn btn-primary">Acceder</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">👤 Pacientes</h5>
+                    <p class="card-text">Gestionar pacientes registrados</p>
+                    <a href="/pacientes/" class="btn btn-primary">Acceder</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">📅 Citas</h5>
+                    <p class="card-text">Agendar y gestionar citas</p>
+                    <a href="/citas/" class="btn btn-primary">Acceder</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
